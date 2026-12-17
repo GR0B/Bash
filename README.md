@@ -15,4 +15,4 @@ to use 'crontab -e' then '0 2 * * * /root/backup.sh' to run at 2am every day
 
 **GenerateFontPreview.sh** - A script to generate previews of ttf true type font files in a folder. Used to generate a preview of all the fonts in Onshape and show which ones support Cyrillic. Works under WSL with ImageMagick installed.  
 
-
+**speedtest_up_GLen.sh** - A crude upload speedtest bash snippet that uses the Google Lens server. Only requires DD and Curl to be already installed so should work on about any linux install. Note that google lens is not a speedtest server so result is very rough and may get blocked in the future, but was good enough for my once off testing to find a network bottleneck.
